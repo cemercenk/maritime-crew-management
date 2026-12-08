@@ -1,0 +1,12 @@
+*.db
+*.db-*
+*.sqlite*
+reports/
+*.xlsx
+*.csv
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+.env
